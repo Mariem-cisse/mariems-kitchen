@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mariem's Kitchen | Senegalese Cuisine</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <style>
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .food-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
+
+        .food-card h3 {
+            margin: 15px 10px 8px;
+        }
+
+        .food-card p {
+            padding: 0 15px;
+            line-height: 1.6;
+        }
+
+        .food-card small {
+            display: block;
+            margin-top: 10px;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .food-card img {
+                height: 210px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="header">
+    <h1>Mariem's Kitchen</h1>
+    <p>Authentic Senegalese & West African Cuisine</p>
+
+    <nav>
+        <a href="{{ url_for('home') }}">Home</a>
+        <a href="#dishes">Main Dishes</a>
+        <a href="#desserts">Desserts</a>
+        <a href="#drinks">Drinks</a>
+        <a href="{{ url_for('login') }}">Login</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Welcome to Mariem's Kitchen</h2>
+    <p>Discover the authentic flavors of Senegal and West Africa.</p>
+    <a href="#dishes" class="btn">Explore Our Menu</a>
+</section>
+
+<section class="intro">
+    <h2>A Taste of Tradition</h2>
+    <p>
+        From traditional Yassa and Thiéboudiène to delicious
+        Thiébou Yapp and homemade drinks, every dish celebrates
+        our culture, family and love for food.
+    </p>
+</section>
+
+<section id="dishes" class="menu-section">
+    <h2>Our Main Dishes</h2>
+
+    <div class="menu-grid">
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600"
+                 alt="West African rice dish">
+            <h3>Jollof Rice</h3>
+            <p>Flavorful rice cooked with tomatoes, peppers and spices.</p>
+        </div>
+
+        <div class="food-card">
+            <img src="https://kjsfood.com/public/uploads/all/lLYdMZecIxa66TUE4eCWvRzTHbvt8qqQFVe7yGnN.webp"
+                 alt="Senegalese chicken Yassa">
+            <h3>Chicken Yassa</h3>
+            <p>Chicken prepared with onions, lemon, mustard and rice.</p>
+        </div>
+
+        <div class="food-card">
+            <img src="https://diodioglow.com/storage/blogs/IMX699718ae078e0-1771509934-699718ae078ec-thieboudienne-nutrition-plus-sain.png"
+                 alt="Senegalese Thiéboudiène">
+            <h3>Thiéboudiène</h3>
+            <p>Traditional fish and rice served with vegetables and tomato sauce.</p>
+        </div>
+
+        <div class="food-card">
+            <img src="https://cdn.aistoucuisine.com/assets/c4ab7d5c-f471-434d-8177-381f4d4bd62d/thiebou-yaap"
+                 alt="Senegalese Thiébou Yapp">
+            <h3>Thiébou Yapp</h3>
+            <p>Traditional Senegalese rice prepared with tender seasoned meat.</p>
+        </div>
+
+        <div class="food-card">
+            <img src="https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/dibi_senegalese_grilled_lamb_with_onion_mustard_sauce.jpg"
+                 alt="Senegalese Dibbi grilled lamb">
+            <h3>Dibbi</h3>
+            <p>Grilled lamb seasoned with spices and served with onions.</p>
+        </div>
+
+        <div class="food-card">
+            <img src="https://www.cuisinedecheznous.net/_next/image/?q=75&url=https%3A%2F%2Fwww.cuisinedecheznous.net%2Fwp-content%2Fuploads%2Fsites%2F7%2F2026%2F02%2F1771071063448-recipe-75167-hd.jpg&w=1920"
+                 alt="Senegalese grilled fish">
+            <h3>Poisson Braisé</h3>
+            <p>Fresh fish grilled and seasoned with flavorful spices.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="desserts" class="menu-section">
+    <h2>Our Desserts</h2>
+
+    <div class="menu-grid">
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?w=600"
+                 alt="Homemade crepes">
+            <h3>Crêpes</h3>
+            <p>Light and delicious homemade crepes with your favorite toppings.</p>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.ajc.com/resizer/v2/CKKEJB3W7LIDZHBMN4ZFKXKZEA.jpg?auth=284c9afa36f0381df00d8497d08247a22c50ffdbfe8ac32922e869bfd935d7d0&height=4496&smart=true&width=3840"
+                 alt="Senegalese Thiakry dessert">
+            <h3>Thiakry</h3>
+            <p>A traditional millet dessert mixed with creamy yogurt.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="drinks" class="menu-section">
+    <h2>Traditional Drinks</h2>
+
+    <div class="menu-grid">
+
+        <div class="food-card">
+            <img src="https://dumplingsandmore.fr/wp-content/uploads/2020/12/2630b2_0e531010756446b7aac86fac348c34a9-mv2.jpg"
+                 alt="Senegalese Bissap hibiscus drink">
+            <h3>Bissap</h3>
+            <p>A refreshing hibiscus drink loved throughout Senegal.</p>
+        </div>
+
+        <div class="food-card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bissap_%26_Ginger_Juice_%287558541174%29.jpg"
+                 alt="Senegalese ginger juice">
+            <h3>Ginger Juice</h3>
+            <p>A refreshing homemade Senegalese ginger drink.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h2>Mariem's Kitchen</h2>
+    <p>Made with love, culture and tradition.</p>
+    <p>&copy; 2026 Mariem's Kitchen. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
